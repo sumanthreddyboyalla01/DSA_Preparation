@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1386-cinema-seat-allocation) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -605,4 +607,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/sumanthreddyboyalla01/DSA_Preparation/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
